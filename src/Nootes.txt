@@ -5,3 +5,11 @@
 *pages are your app different pages like login signup etc
 *we make a component names Dasboard which is imported and used in main App.jsx file
 
+
+---when you place a component inside another component then components are nested 
+*parent compoent recieves the data or anything from child ocmpoenet
+*like in our example card component is child and Applayout component is parent component
+*the data passed to parent compoent from chiild is received as prop inside parent component with prop.children key
+
+then this props is received inside parent component and used there like in our example h1 and cardcomponent is passed as props as children 
+

@@ -8,7 +8,11 @@ import {
 } from '@ant-design/icons';
 import { Button, Layout, Menu, theme } from 'antd';
 const { Header, Sider, Content } = Layout;
-const AppLayout = () => {
+const AppLayout = ({children}) => {
+
+    console.log(children)
+
+
   const [collapsed, setCollapsed] = useState(false);
   const {
     token: { colorBgContainer, borderRadiusLG },
@@ -62,7 +66,6 @@ const AppLayout = () => {
             borderRadius: borderRadiusLG,
           }}
         >
-          Content
         </Content>
       </Layout>
     </Layout>
