@@ -1,12 +1,14 @@
 import logo from './logo.svg';
 import './App.css';
-import AppLayout from './components/Layout.jsx';
+import Dashboard from './pages/Dashboard.jsx'
+
 
 function App() {
   return (
     <div>
-      <AppLayout/>
+        <Dashboard/>
     </div>  
+
   
   );
 }

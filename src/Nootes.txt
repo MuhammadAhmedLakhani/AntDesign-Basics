@@ -1,0 +1,7 @@
+//
+
+
+* its  better approach to make seprate pages folder in src
+*pages are your app different pages like login signup etc
+*we make a component names Dasboard which is imported and used in main App.jsx file
+
