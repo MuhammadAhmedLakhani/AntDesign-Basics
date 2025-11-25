@@ -13,3 +13,17 @@
 
 then this props is received inside parent component and used there like in our example h1 and cardcomponent is passed as props as children 
 
+
+---grid
+
+*ant design grid consists of 24 columns
+
+*span prop is used whne no reponsive design intended
+*lg{24} and different props use for responsive design
+*all sum must equal to 24 in multi column grid 
+*if one is 13 and other is 12 then 13 will be applied and 12 in seprate grid
+
+
+---gutter
+
+gutter doesnot work in single column grid
