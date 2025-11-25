@@ -23,6 +23,11 @@ then this props is received inside parent component and used there like in our e
 *all sum must equal to 24 in multi column grid 
 *if one is 13 and other is 12 then 13 will be applied and 12 in seprate grid
 
+--grid v2
+
+*you can nest rows inside another rows
+*col cannot be nested directly without row
+*nested row have itself 24 column grid whch we divide it and with 6 and 6 and use justify to avail 12 colun emty space
 
 ---gutter
 
